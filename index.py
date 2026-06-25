@@ -2,11 +2,11 @@ constante_bonus = 1000
 
 # 1) Solicita ao usuário que digite seu nome
 while True:
-    nome_usuario = input("Por favor, informe seu nome, apenas letras: ")
-    if nome_usuario.isalpha():
+    nome_usuario = input("Por favor, informe seu nome completo, apenas letras: ")
+    if nome_usuario.replace(" ", "").isalpha():
         break
     else:
-        print("por favor informe um nome valido.")
+        print("por favor informe seu nome valido, sem numeros.")
 
 # 2) Solicita ao usuário que digite o valor do seu salário
 # Converte a entrada para um número de ponto flutuante
