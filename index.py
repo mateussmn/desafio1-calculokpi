@@ -13,7 +13,10 @@ while True:
 while True:
     try:
         salario_usuario = float(input("Agora, informe seu salario: "))
-        break
+        if salario_usuario >= 0:
+            break
+        else:
+            print("O salário deve ser um valor maior que zero.")
     except ValueError:
         print("Entrada inválida! Por favor, digite apenas números.")
 
@@ -22,7 +25,10 @@ while True:
 while True:
     try:
         bonus_usuario = float(input("Agora, informe seu bonus: "))
-        break
+        if bonus_usuario >= 0:
+            break
+        else:
+            print("O bônus não pode ser um valor negativo.")
     except ValueError:
         print("Entrada inválida! Por favor, digite apenas números.")
 
