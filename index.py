@@ -1,10 +1,11 @@
 # 1) Solicita ao usuário que digite seu nome
 
 nome_usuario = input("Por favor, informe seu nome")
-print(nome_usuario)
 
 # 2) Solicita ao usuário que digite o valor do seu salário
 # Converte a entrada para um número de ponto flutuante
+salario_usuario = float(input("Agora, informe seu salario"))
+print(salario_usuario)
 
 # 3) Solicita ao usuário que digite o valor do bônus recebido
 # Converte a entrada para um número de ponto flutuante
