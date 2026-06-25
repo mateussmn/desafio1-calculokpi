@@ -14,6 +14,6 @@ bonus_usuario = float(input("Agora, informe seu bonus: "))
 
 # 4) Calcule o valor do bônus final
 kpi = constante_bonus + salario_usuario * bonus_usuario
-print(kpi)
 
-# 5) Imprime a mensagem personalizada incluindo o nome do usuário, salário e bônus 
+# 5) Imprime a mensagem personalizada incluindo o nome do usuário, salário e bônus
+print(f"Olá {nome_usuario}, o valor de bonus kpi é de {kpi}")
